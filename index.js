@@ -49,7 +49,7 @@ addItemButton.addEventListener("click", function () {
 // Write a JavaScript function that adds items to the array 
 // and updates the displayed list dynamically when the button is clicked.
 
- cart.push(shoppingList); 
+ cart.push(item); 
   renderCart();
   addItem.value = ""; 
 
